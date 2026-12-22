@@ -1,0 +1,1 @@
+# tiktok-affiliate-mcp-legal
